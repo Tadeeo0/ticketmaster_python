@@ -1,0 +1,8 @@
+build/
+dist/
+*.pkg
+*.zip
+*.exe
+*.msi
+*.pyc
+__pycache__/
